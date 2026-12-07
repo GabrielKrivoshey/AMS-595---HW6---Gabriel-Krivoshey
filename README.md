@@ -1,0 +1,1 @@
+# AMS-595---HW6---Gabriel-Krivoshey
